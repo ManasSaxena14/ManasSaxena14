@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="252" viewBox="0 0 1000 252" role="img" aria-label="Recognition and leadership: Top 20 all-India at Cars24 Car-a-thon 2026; Naukri Young Turks 2025 Emerging Talent; Vice President, Finance Club; Operations Head, Esports Club">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="384" viewBox="0 0 1000 384" role="img" aria-label="Recognition and leadership">
 <title>Recognition and leadership</title>
 <style><![CDATA[
   @keyframes up { from {opacity:0;transform:translateY(8px)} to {opacity:1;transform:none} }@keyframes fade { from {opacity:0} to {opacity:1} }@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
@@ -8,32 +8,39 @@
   .dd { font: 400 13px 'Inter', 'Geist', 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #a1a1aa; }
 ]]></style>
 <g >
-  <rect x="0.5" y="0.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
+  <rect x="0.5" y="0.5" width="999" height="119" rx="14" fill="#111113" stroke="#27272a"/>
   <text class="big" x="28" y="72">Top 20</text>
   <line x1="140" y1="28" x2="140" y2="92" stroke="#1e1e22"/>
-  <text class="k" x="162" y="40">ALL-INDIA · 2026</text>
+  <text class="k" x="162" y="40">ALL-INDIA · NATIONAL HACKATHON · 2026</text>
   <text class="tt" x="162" y="66">Cars24 Car-a-thon</text>
-  <text class="dd" x="162" y="90">PIT-24: a 24-second car-cleaning line, simulated in 3D</text>
-</g><g >
-  <rect x="508.5" y="0.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
-  <text class="big" x="536" y="72">2025</text>
-  <line x1="648" y1="28" x2="648" y2="92" stroke="#1e1e22"/>
-  <text class="k" x="670" y="40">EMERGING TALENT</text>
-  <text class="tt" x="670" y="66">Naukri Young Turks</text>
-  <text class="dd" x="670" y="90">Recognised in a nationwide contest for students</text>
+  <text class="dd" x="162" y="90">PIT-24: a pit-lane assembly line that cleans a used car every 24 seconds, backed by a replayable 3D simulation</text>
 </g><g >
   <rect x="0.5" y="132.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
-  <text class="big" x="28" y="204">VP</text>
+  <text class="big" x="28" y="204">1st</text>
   <line x1="140" y1="160" x2="140" y2="224" stroke="#1e1e22"/>
-  <text class="k" x="162" y="172">VICE PRESIDENT</text>
-  <text class="tt" x="162" y="198">Finance Club</text>
-  <text class="dd" x="162" y="222">FinSetu India–US collab · Zerodha-partnered quiz</text>
+  <text class="k" x="162" y="172">HACKATHON WINNER</text>
+  <text class="tt" x="162" y="198">Cyber Security Hackathon</text>
+  <text class="dd" x="162" y="222">First place at Rishihood University</text>
 </g><g >
   <rect x="508.5" y="132.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
-  <text class="big" x="536" y="204">Ops</text>
+  <text class="big" x="536" y="204">Gold</text>
   <line x1="648" y1="160" x2="648" y2="224" stroke="#1e1e22"/>
-  <text class="k" x="670" y="172">OPERATIONS HEAD</text>
-  <text class="tt" x="670" y="198">Esports Club</text>
-  <text class="dd" x="670" y="222">Logistics and scheduling for campus tournaments</text>
+  <text class="k" x="670" y="172">QUANT CHALLENGE</text>
+  <text class="tt" x="670" y="198">WorldQuant BRAIN</text>
+  <text class="dd" x="670" y="222">Gold level in the WorldQuant Challenge</text>
+</g><g >
+  <rect x="0.5" y="264.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
+  <text class="big" x="28" y="336">2025</text>
+  <line x1="140" y1="292" x2="140" y2="356" stroke="#1e1e22"/>
+  <text class="k" x="162" y="304">EMERGING TALENT</text>
+  <text class="tt" x="162" y="330">Naukri Young Turks</text>
+  <text class="dd" x="162" y="354">National recognition from Naukri.com</text>
+</g><g >
+  <rect x="508.5" y="264.5" width="491" height="119" rx="14" fill="#111113" stroke="#27272a"/>
+  <text class="big" x="536" y="336">VP</text>
+  <line x1="648" y1="292" x2="648" y2="356" stroke="#1e1e22"/>
+  <text class="k" x="670" y="304">LEADERSHIP</text>
+  <text class="tt" x="670" y="330">Finance Club</text>
+  <text class="dd" x="670" y="354">FinSetu India–US collab · Zerodha-partnered quiz</text>
 </g>
 </svg>

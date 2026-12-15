@@ -129,7 +129,7 @@ def header():
   <line x1="44" y1="274" x2="{W - 44}" y2="274" stroke="{LINE_SOFT}"/>
   <g >
     <text class="meta" x="44" y="298">BASED IN INDIA</text>
-    <text class="meta" x="{W / 2}" y="298" text-anchor="middle">LLM SYSTEMS · BACKENDS · DATA</text>
+    <text class="meta" x="{W / 2}" y="298" text-anchor="middle">REAL-TIME SYSTEMS · APPLIED AI · DATA</text>
     <text class="meta" x="{W - 44}" y="298" text-anchor="end" style="fill:{SOFT}">MANAS-SAXENA.VERCEL.APP <tspan fill="{ACCENT}">↗</tspan></text>
   </g>
 </g>
@@ -143,11 +143,11 @@ def header():
 # =====================================================================
 ABOUT_ROWS = [
     ("EDUCATION", "B.Tech Computer Science & AI · Newton School of Technology × Rishihood University · 2024–28"),
-    ("I BUILD", "LLM gateways · agentic AI pipelines · race-safe backends · data stories"),
-    ("CORE STACK", "TypeScript · Next.js · NestJS · FastAPI · PostgreSQL · Redis · LangGraph"),
+    ("I BUILD", "Real-time platforms · AI agents and RAG · forecasting models · data stories"),
+    ("CORE STACK", "TypeScript · React · Next.js · NestJS · Python · FastAPI · PostgreSQL · Redis"),
     ("I CARE ABOUT", "Concurrency, correctness, test coverage and p95 latency"),
-    ("OFF KEYBOARD", "Vice President, Finance Club (FinSetu India–US) · Operations Head, Esports Club"),
-    ("OPEN TO", "Internships · collaborations · hard engineering problems"),
+    ("OFF KEYBOARD", "Vice President, Finance Club · workshops, investment simulations and the club's budget"),
+    ("OPEN TO", "AI/ML and full-stack internships · freelance builds · anything where tech meets finance"),
 ]
 
 
@@ -181,6 +181,49 @@ def about():
     write("about.svg", svg)
 
 # =====================================================================
+# EXPERIENCE
+# =====================================================================
+EXPERIENCE = [
+    dict(when="SEP — DEC 2026", where="Remote", role="AI & Full Stack Developer Intern", org="WisBees · TimeArrow Pvt. Ltd.",
+         points=["Built an investment advisory platform: 14 pages and 12 APIs on Next.js, TypeScript and PostgreSQL",
+                 "Portfolio scanner that turns CAS PDFs and broker CSV / XLSX files into 10 analyses",
+                 "RAG copilot with a guard against ungrounded numbers, SEBI approval workflow, 172 tests"]),
+    dict(when="MAY — JUL 2026", where="Rishihood University", role="Web Developer", org="Finanza Club",
+         points=["Built the club website end to end: home, events, projects, members and a newsletter archive",
+                 "Members publish through Sanity CMS without touching code; static pages stay fast on any phone"]),
+]
+
+
+def experience():
+    W, y, rows = 1000, 0, []
+    for i, e in enumerate(EXPERIENCE):
+        if i:
+            rows.append(f'<line x1="40" y1="{y}" x2="{W - 40}" y2="{y}" stroke="{LINE_SOFT}"/>')
+        rows.append(f'''<circle cx="44" cy="{y + 41}" r="3.5" fill="{ACCENT if i == 0 else FAINT}"/>
+<text class="k" x="58" y="{y + 45}">{esc(e["when"])}</text>
+<text class="w" x="58" y="{y + 67}">{esc(e["where"])}</text>
+<text x="260" y="{y + 47}"><tspan class="r">{esc(e["role"])}</tspan><tspan class="o" dx="12">{esc(e["org"])}</tspan></text>''')
+        for j, pt in enumerate(e["points"]):
+            py = y + 78 + j * 25
+            rows.append(f'<line x1="260" y1="{py - 5}" x2="270" y2="{py - 5}" stroke="{FAINT}"/>'
+                        f'<text class="p" x="282" y="{py}">{esc(pt)}</text>')
+        y += 78 + len(e["points"]) * 25 + 10
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{y}" viewBox="0 0 {W} {y}" role="img" aria-label="Experience">
+<title>Experience</title>
+<style><![CDATA[
+  .k {{ font: 500 11px {MONO}; letter-spacing: 1.6px; fill: {SOFT}; }}
+  .w {{ font: 400 13px {SANS}; fill: {DIM}; }}
+  .r {{ font: 600 19px {SANS}; letter-spacing: -.3px; fill: {INK}; }}
+  .o {{ font: italic 400 19px {SERIF}; fill: {SOFT}; }}
+  .p {{ font: 400 14.5px {SANS}; fill: {MUTED}; }}
+]]></style>
+{panel(W, y)}
+{''.join(rows)}
+</svg>'''
+    write("experience.svg", svg)
+
+
+# =====================================================================
 # STACK (monochrome, replaces the colourful icon grid)
 # =====================================================================
 STACK = [
@@ -189,7 +232,7 @@ STACK = [
     ("BACKEND", ["Node.js", "NestJS", "Express", "FastAPI", "Prisma"]),
     ("DATA & CLOUD", ["PostgreSQL", "Redis", "MongoDB", "AWS", "Docker"]),
 ]
-STACK_AI = ["LangGraph", "LangChain", "RAG", "Hugging Face", "scikit-learn", "Pandas", "NumPy", "DuckDB", "Tableau"]
+STACK_AI = ["LangGraph", "LangChain", "RAG", "Hugging Face", "scikit-learn", "Pandas", "PyTorch", "XGBoost", "Tableau"]
 
 
 def stack():
@@ -414,19 +457,19 @@ def card(c):
 
 
 CARDS = [
-    dict(id="hireflow", W=1000, status="LIVE", idx="01", cat="FEATURED · HIRING PLATFORM + ATS",
-         title="HireFlow", subtitle="A two-sided hiring platform and applicant tracking system",
-         desc=["Job seekers track every application; companies post jobs, run their hiring pipeline and book interviews with 4-role RBAC.",
-               "Double-booking is impossible via Postgres exclusion constraints (verified at 20 concurrent bookings); resumes scored by TF-IDF."],
-         metrics=[("441", "tests in CI"), ("97%", "API coverage"),
-                  ("<25ms", "p95 at 50 concurrent users"), ("7", "pg-boss job queues")],
-         tech=["Next.js", "NestJS", "PostgreSQL", "pg-boss", "TF-IDF", "RBAC", "Vercel", "Render"]),
-    dict(id="dugout", status="LIVE", idx="02", cat="REAL-TIME SPORTS",
-         title="The Dugout", subtitle="Live player auctions and tournaments",
-         desc=["Five sports, from the auction to live match scoring. Atomic Redis",
-               "Lua scripts pick one winner per bid; every sale is event-sourced."],
-         metrics=[("~350", "tests in CI"), ("20ms", "p95, 100 bidders"), ("1,596", "players to bid on")],
-         tech=["React", "NestJS", "PostgreSQL", "Redis", "Socket.IO"]),
+    dict(id="dugout", W=1000, status="LIVE", idx="01", cat="FEATURED · REAL-TIME SPORTS PLATFORM",
+         title="The Dugout", subtitle="Live player auctions and tournaments for five sports",
+         desc=["Owners bid from their phones and every screen sees the same price and clock; the squads then play scored leagues and knockouts.",
+               "Atomic Redis Lua scripts pick exactly one winner per bid; PostgreSQL keeps an append-only event log with row-level security."],
+         metrics=[("20ms", "p95 bid decision, 100 bidders"), ("16ms", "p99 to reach every screen"),
+                  ("~350", "tests on every push"), ("1,596", "players ready to bid on")],
+         tech=["TypeScript", "React", "NestJS", "PostgreSQL", "Redis", "Lua", "Socket.IO", "Playwright"]),
+    dict(id="hireflow", status="LIVE", idx="02", cat="HIRING PLATFORM + ATS",
+         title="HireFlow", subtitle="Two-sided hiring platform and ATS",
+         desc=["Job seekers track applications; companies run their pipeline.",
+               "Postgres exclusion constraints make double-booking impossible."],
+         metrics=[("441", "tests in CI"), ("97%", "API coverage"), ("<25ms", "p95 at 50 users")],
+         tech=["Next.js", "NestJS", "PostgreSQL", "pg-boss", "RBAC"]),
     dict(id="resolveiq", status="OPEN SOURCE", idx="03", cat="AI SUPPORT",
          title="ResolveIQ", subtitle="Support ticket intelligence",
          desc=["Drafts cited replies with RAG, routes each ticket to a queue and",
@@ -473,26 +516,26 @@ CARDS = [
 
 
 LAB = [
-    dict(id="auraroast", status="LIVE", idx="10", cat="COMMERCE + AI",
+    dict(id="metroflow", status="LIVE", idx="10", cat="DEEP LEARNING · TEAM",
+         title="MetroFlow", subtitle="Traffic forecasting with graph networks",
+         desc=["A DCRNN + XGBoost hybrid on 207 Los Angeles road sensors:",
+               "13–14% lower error than XGBoost under a leak-free protocol."],
+         metrics=[], tech=["PyTorch", "GNN", "XGBoost", "Streamlit"]),
+    dict(id="auraroast", status="LIVE", idx="11", cat="COMMERCE + AI",
          title="AuraRoast", subtitle="Specialty-coffee commerce platform",
          desc=["Idempotent orders, atomic table booking, a live delivery map,",
                "UPI payments and an AI barista that fills your cart."],
          metrics=[], tech=["Next.js", "Drizzle", "PostgreSQL", "Three.js", "Groq"]),
-    dict(id="axiom", status="LIVE", idx="11", cat="MULTI-MODEL AI",
+    dict(id="axiom", status="LIVE", idx="12", cat="MULTI-MODEL AI",
          title="Axiom AI", subtitle="Multi-model AI workspace",
          desc=["Routes every task to the right engine: Groq for sub-second",
                "answers, Cerebras for deep reasoning, in one interface."],
          metrics=[], tech=["React", "Node.js", "Groq", "Cerebras"]),
-    dict(id="cartify", status="LIVE", idx="12", cat="AI E-COMMERCE",
+    dict(id="cartify", status="CODE", idx="13", cat="AI E-COMMERCE",
          title="Cartify AI", subtitle="AI-powered e-commerce platform",
          desc=["A conversational shopping assistant, personalised",
                "recommendations and intelligent search filtering."],
          metrics=[], tech=["MongoDB", "Express", "React", "Node.js"]),
-    dict(id="traffic", status="LIVE", idx="13", cat="DEEP LEARNING",
-         title="Traffic Flow", subtitle="Freeway speed forecasting on METR-LA",
-         desc=["207 sensors, a leak-free pipeline, 6 forecasting baselines",
-               "and experiments on what per-sensor models miss."],
-         metrics=[], tech=["Python", "Deep Learning", "Streamlit"]),
 ]
 
 
@@ -500,18 +543,21 @@ LAB = [
 # RECOGNITION
 # =====================================================================
 def achievements():
-    W, H = 1000, 252
+    # the first item spans the full width, the rest form a two-column grid
     items = [
-        ("Top 20", "ALL-INDIA · 2026", "Cars24 Car-a-thon", "PIT-24: a 24-second car-cleaning line, simulated in 3D"),
-        ("2025", "EMERGING TALENT", "Naukri Young Turks", "Recognised in a nationwide contest for students"),
-        ("VP", "VICE PRESIDENT", "Finance Club", "FinSetu India–US collab · Zerodha-partnered quiz"),
-        ("Ops", "OPERATIONS HEAD", "Esports Club", "Logistics and scheduling for campus tournaments"),
+        ("Top 20", "ALL-INDIA · NATIONAL HACKATHON · 2026", "Cars24 Car-a-thon", "PIT-24: a pit-lane assembly line that cleans a used car every 24 seconds, backed by a replayable 3D simulation"),
+        ("1st", "HACKATHON WINNER", "Cyber Security Hackathon", "First place at Rishihood University"),
+        ("Gold", "QUANT CHALLENGE", "WorldQuant BRAIN", "Gold level in the WorldQuant Challenge"),
+        ("2025", "EMERGING TALENT", "Naukri Young Turks", "National recognition from Naukri.com"),
+        ("VP", "LEADERSHIP", "Finance Club", "FinSetu India–US collab · Zerodha-partnered quiz"),
     ]
-    tw, th, gap = 492, 120, 12
+    W, th, gap = 1000, 120, 12
+    H = 3 * th + 2 * gap
     tiles = []
     for i, (big, kicker, title, desc) in enumerate(items):
-        x = 0 if i % 2 == 0 else tw + 16
-        y = 0 if i < 2 else th + gap
+        tw = W if i == 0 else 492
+        x = 0 if i == 0 or i % 2 else 508
+        y = 0 if i == 0 else (1 + (i - 1) // 2) * (th + gap)
         tiles.append(f'''<g >
   <rect x="{x + .5}" y="{y + .5}" width="{tw - 1}" height="{th - 1}" rx="14" fill="{SURFACE}" stroke="{LINE}"/>
   <text class="big" x="{x + 28}" y="{y + 72}">{esc(big)}</text>
@@ -520,7 +566,7 @@ def achievements():
   <text class="tt" x="{x + 162}" y="{y + 66}">{esc(title)}</text>
   <text class="dd" x="{x + 162}" y="{y + 90}">{esc(desc)}</text>
 </g>''')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Recognition and leadership: Top 20 all-India at Cars24 Car-a-thon 2026; Naukri Young Turks 2025 Emerging Talent; Vice President, Finance Club; Operations Head, Esports Club">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Recognition and leadership">
 <title>Recognition and leadership</title>
 <style><![CDATA[
   {base_css()}
@@ -558,15 +604,17 @@ def footer():
 if __name__ == "__main__":
     header()
     about()
+    experience()
     stack()
     for slug, idx, label, note in [
         ("about", "01", "About", "WHO I AM"),
-        ("stack", "02", "Stack", "TOOLS I SHIP WITH"),
-        ("projects", "03", "Selected work", "2024 — 2026"),
+        ("experience", "02", "Experience", "SHIPPED FOR REAL USERS"),
+        ("projects", "03", "Selected work", "2025 — 2026"),
         ("lab", "04", "More projects", "FROM THE LAB"),
-        ("achievements", "05", "Recognition", "WINS AND ROLES"),
-        ("stats", "06", "GitHub activity", "AT A GLANCE"),
-        ("connect", "07", "Contact", "LET'S TALK"),
+        ("stack", "05", "Stack", "TOOLS I SHIP WITH"),
+        ("achievements", "06", "Recognition", "WINS AND ROLES"),
+        ("stats", "07", "GitHub activity", "AT A GLANCE"),
+        ("connect", "08", "Contact", "LET'S TALK"),
     ]:
         section(slug, idx, label, note)
     for c in CARDS + LAB:

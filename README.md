@@ -18,26 +18,26 @@
 
 <img src="./art/section_about.svg" width="100%" alt="01 About"/>
 
-<img src="./art/about.svg" width="100%" alt="I ship production-grade systems where correctness is measurable. Education: B.Tech CS and AI, Newton School of Technology x Rishihood University, 2024-28. I build LLM gateways, agentic AI pipelines, race-safe backends and data stories. Core stack: TypeScript, Next.js, NestJS, FastAPI, PostgreSQL, Redis, LangGraph. Open to internships and collaborations."/>
+<img src="./art/about.svg" width="100%" alt="I ship production-grade systems where correctness is measurable. B.Tech CS and AI, Newton School of Technology x Rishihood University, 2024-28. I build real-time platforms, AI agents and RAG, forecasting models and data stories. Core stack: TypeScript, React, Next.js, NestJS, Python, FastAPI, PostgreSQL, Redis. Open to AI/ML and full-stack internships and freelance builds."/>
 
 <br/><br/>
 
-<img src="./art/section_stack.svg" width="100%" alt="02 Stack"/>
+<img src="./art/section_experience.svg" width="100%" alt="02 Experience"/>
 
-<img src="./art/stack.svg" width="100%" alt="Stack. Languages: TypeScript, JavaScript, Python, C++, SQL. Frontend: Next.js, React, Tailwind CSS, Three.js, Vite. Backend: Node.js, NestJS, Express, FastAPI, Prisma. Data and cloud: PostgreSQL, Redis, MongoDB, AWS, Docker. AI, ML and data: LangGraph, LangChain, RAG, Hugging Face, scikit-learn, Pandas, NumPy, DuckDB, Tableau."/>
+<img src="./art/experience.svg" width="100%" alt="AI and Full Stack Developer Intern at WisBees (TimeArrow Pvt. Ltd.), September to December 2026: investment advisory platform, portfolio scanner, RAG copilot and SEBI approval workflow with 172 tests. Web Developer at Finanza Club, Rishihood University, May to July 2026: built the club website."/>
 
-<br/>
+<br/><br/>
 
 <img src="./art/section_projects.svg" width="100%" alt="03 Selected work"/>
 
-<a href="https://github.com/ManasSaxena14/HireFlow"><img src="./art/card_hireflow.svg" width="100%" alt="HireFlow: two-sided hiring platform and ATS"/></a>
-<p align="center"><a href="https://hire-flow-opal-five.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/HireFlow"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/card_dugout.svg" width="100%" alt="The Dugout: live player auctions and tournaments for five sports"/></a>
+<p align="center"><a href="https://thedugout-live.pages.dev"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/card_dugout.svg" width="100%" alt="The Dugout: live player auctions and tournaments for five sports"/></a>
-<p align="center"><a href="https://thedugout-live.pages.dev"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/HireFlow"><img src="./art/card_hireflow.svg" width="100%" alt="HireFlow: two-sided hiring platform and ATS"/></a>
+<p align="center"><a href="https://hire-flow-opal-five.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/HireFlow"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ManasSaxena14/ResolveIQ"><img src="./art/card_resolveiq.svg" width="100%" alt="ResolveIQ: AI support ticket intelligence"/></a>
@@ -61,8 +61,8 @@
 <p align="center"><a href="https://churnly-1.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/Churnly"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/Orbyt_Openrouter-clone.git"><img src="./art/card_orbyt.svg" width="100%" alt="Orbyt: self-hosted OpenAI-compatible LLM gateway"/></a>
-<p align="center"><a href="https://openrouter-clone-dashboard.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/ORBYT--openrouter-clone"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/Orbyt_Openrouter-clone"><img src="./art/card_orbyt.svg" width="100%" alt="Orbyt: self-hosted OpenAI-compatible LLM gateway"/></a>
+<p align="center"><a href="https://openrouter-clone-dashboard.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/Orbyt_Openrouter-clone"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 </tr>
 <tr>
@@ -84,35 +84,43 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/AuraRoast"><img src="./art/card_auraroast.svg" width="100%" alt="AuraRoast: specialty-coffee commerce"/></a>
-<p align="center"><a href="https://aura-roast-cafe.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/AuraRoast"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/MetroFlow_MachineAndDeepLearning"><img src="./art/card_metroflow.svg" width="100%" alt="MetroFlow: traffic forecasting with graph neural networks"/></a>
+<p align="center"><a href="https://trafficflowamldl.streamlit.app"><img src="./art/btn_app.svg" height="44" alt="Open app"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/MetroFlow_MachineAndDeepLearning"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/AXIOM_AI--LLM-"><img src="./art/card_axiom.svg" width="100%" alt="Axiom AI: multi-model AI workspace"/></a>
-<p align="center"><a href="https://axiomai-two.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/AXIOM_AI--LLM-"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/AuraRoast"><img src="./art/card_auraroast.svg" width="100%" alt="AuraRoast: specialty-coffee commerce"/></a>
+<p align="center"><a href="https://aura-roast-cafe.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/AuraRoast"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/CARTIFY-AI"><img src="./art/card_cartify.svg" width="100%" alt="Cartify AI: AI-powered e-commerce"/></a>
-<p align="center"><a href="https://cartifyai-lime.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/CARTIFY-AI"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/AXIOM_AI--LLM-"><img src="./art/card_axiom.svg" width="100%" alt="Axiom AI: multi-model AI workspace"/></a>
+<p align="center"><a href="https://axiomai-two.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/AXIOM_AI--LLM-"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ManasSaxena14/TrafficFlowControl_AIML-DL_T036"><img src="./art/card_traffic.svg" width="100%" alt="Traffic flow forecasting on METR-LA"/></a>
-<p align="center"><a href="https://trafficflowamldl.streamlit.app"><img src="./art/btn_app.svg" height="44" alt="Open app"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/TrafficFlowControl_AIML-DL_T036"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+<a href="https://github.com/ManasSaxena14/CARTIFY-AI"><img src="./art/card_cartify.svg" width="100%" alt="Cartify AI: AI-powered e-commerce"/></a>
+<p align="center"><a href="https://github.com/ManasSaxena14/CARTIFY-AI"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
 </tr>
 </table>
 
 <br/>
 
-<img src="./art/section_achievements.svg" width="100%" alt="05 Recognition"/>
+<img src="./art/section_stack.svg" width="100%" alt="05 Stack"/>
 
-<img src="./art/achievements.svg" width="100%" alt="Top 20 all-India at Cars24 Car-a-thon 2026; Naukri Young Turks 2025 Emerging Talent; Vice President, Finance Club; Operations Head, Esports Club"/>
+<img src="./art/stack.svg" width="100%" alt="Stack. Languages: TypeScript, JavaScript, Python, C++, SQL. Frontend: Next.js, React, Tailwind CSS, Three.js, Vite. Backend: Node.js, NestJS, Express, FastAPI, Prisma. Data and cloud: PostgreSQL, Redis, MongoDB, AWS, Docker. AI, ML and data: LangGraph, LangChain, RAG, Hugging Face, scikit-learn, Pandas, PyTorch, XGBoost, Tableau."/>
 
 <br/><br/>
 
-<img src="./art/section_stats.svg" width="100%" alt="06 GitHub activity"/>
+<img src="./art/section_achievements.svg" width="100%" alt="06 Recognition"/>
+
+<img src="./art/achievements.svg" width="100%" alt="Top 20 all-India at Cars24 Car-a-thon 2026; winner of the Cyber Security Hackathon at Rishihood University; Gold level in the WorldQuant Challenge; Naukri Young Turks 2025 Emerging Talent; Vice President, Finance Club"/>
+
+<p align="center">See the PIT-24 entry: <a href="https://pit24-site.vercel.app">solution</a> and <a href="https://pit24-simulation.vercel.app">3D simulation</a> · <a href="https://manas-saxena.vercel.app/certificates/worldquant-gold.webp">WorldQuant certificate</a></p>
+
+<br/>
+
+<img src="./art/section_stats.svg" width="100%" alt="07 GitHub activity"/>
 
 <!-- Generated by scripts/build_stats.py and published to the output branch -->
 <img width="100%" src="https://raw.githubusercontent.com/ManasSaxena14/ManasSaxena14/output/profile/stats.svg" alt="GitHub stats"/>
@@ -132,7 +140,7 @@
 
 <br/><br/>
 
-<img src="./art/section_connect.svg" width="100%" alt="07 Contact"/>
+<img src="./art/section_connect.svg" width="100%" alt="08 Contact"/>
 
 <p align="center">
 Open to internships and collaborations. If you have a hard problem, I'd like to hear about it.

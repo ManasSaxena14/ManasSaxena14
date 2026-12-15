@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="301" viewBox="0 0 1000 301" role="img" aria-label="Experience">
+<title>Experience</title>
+<style><![CDATA[
+  .k { font: 500 11px 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 1.6px; fill: #c4c4cc; }
+  .w { font: 400 13px 'Inter', 'Geist', 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8b8b94; }
+  .r { font: 600 19px 'Inter', 'Geist', 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: -.3px; fill: #fafafa; }
+  .o { font: italic 400 19px 'Instrument Serif', 'Iowan Old Style', Georgia, 'Times New Roman', serif; fill: #c4c4cc; }
+  .p { font: 400 14.5px 'Inter', 'Geist', 'Helvetica Neue', 'Segoe UI', Helvetica, Arial, sans-serif; fill: #a1a1aa; }
+]]></style>
+<rect x=".5" y=".5" width="999" height="300" rx="16" fill="#111113" stroke="#27272a"/>
+<circle cx="44" cy="41" r="3.5" fill="#c8f25a"/>
+<text class="k" x="58" y="45">SEP — DEC 2026</text>
+<text class="w" x="58" y="67">Remote</text>
+<text x="260" y="47"><tspan class="r">AI &amp; Full Stack Developer Intern</tspan><tspan class="o" dx="12">WisBees · TimeArrow Pvt. Ltd.</tspan></text><line x1="260" y1="73" x2="270" y2="73" stroke="#5f5f68"/><text class="p" x="282" y="78">Built an investment advisory platform: 14 pages and 12 APIs on Next.js, TypeScript and PostgreSQL</text><line x1="260" y1="98" x2="270" y2="98" stroke="#5f5f68"/><text class="p" x="282" y="103">Portfolio scanner that turns CAS PDFs and broker CSV / XLSX files into 10 analyses</text><line x1="260" y1="123" x2="270" y2="123" stroke="#5f5f68"/><text class="p" x="282" y="128">RAG copilot with a guard against ungrounded numbers, SEBI approval workflow, 172 tests</text><line x1="40" y1="163" x2="960" y2="163" stroke="#1e1e22"/><circle cx="44" cy="204" r="3.5" fill="#5f5f68"/>
+<text class="k" x="58" y="208">MAY — JUL 2026</text>
+<text class="w" x="58" y="230">Rishihood University</text>
+<text x="260" y="210"><tspan class="r">Web Developer</tspan><tspan class="o" dx="12">Finanza Club</tspan></text><line x1="260" y1="236" x2="270" y2="236" stroke="#5f5f68"/><text class="p" x="282" y="241">Built the club website end to end: home, events, projects, members and a newsletter archive</text><line x1="260" y1="261" x2="270" y2="261" stroke="#5f5f68"/><text class="p" x="282" y="266">Members publish through Sanity CMS without touching code; static pages stay fast on any phone</text>
+</svg>

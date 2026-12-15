@@ -8,7 +8,7 @@
   @keyframes grow { from {transform:scaleX(0)} to {transform:scaleX(1)} }
 ]]></style>
 <g >
-  <text class="idx" x="2" y="41">06</text>
+  <text class="idx" x="2" y="41">07</text>
   <text class="lbl" x="64" y="43">GitHub activity</text>
 </g>
 <line class="ln" x1="320" y1="34" x2="886" y2="34" stroke="#27272a"/>
