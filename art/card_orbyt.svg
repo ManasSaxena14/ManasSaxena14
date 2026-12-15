@@ -20,7 +20,7 @@
   <rect width="500" height="320" fill="#111113"/>
   <rect width="500" height="320" fill="url(#rg-orbyt)"/>
   <g >
-    <text class="idx" x="28" y="40">05</text>
+    <text class="idx" x="28" y="40">07</text>
     <text class="cat" x="56" y="40">LLM INFRASTRUCTURE</text>
     <rect x="412.4" y="24" width="59.6" height="24" rx="12" fill="none" stroke="#27272a"/>
     <circle cx="426.4" cy="36" r="3" fill="#c8f25a"/>

@@ -36,6 +36,17 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/card_dugout.svg" width="100%" alt="The Dugout: live player auctions and tournaments for five sports"/></a>
+<p align="center"><a href="https://thedugout-live.pages.dev"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/TheDugout"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ManasSaxena14/ResolveIQ"><img src="./art/card_resolveiq.svg" width="100%" alt="ResolveIQ: AI support ticket intelligence"/></a>
+<!-- ResolveIQ live link: add a btn_live.svg link here, as on the other cards, and set status="LIVE" in scripts/build_assets.py -->
+<p align="center"><a href="https://github.com/ManasSaxena14/ResolveIQ"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/ManasSaxena14/FinSight-AI-Intelligent-Financial-Forecasting-Advisory-System"><img src="./art/card_finsight.svg" width="100%" alt="FinSight AI: finance forecasting and advisory"/></a>
 <p align="center"><a href="https://finsight-ai-intelligent-financial.vercel.app"><img src="./art/btn_live.svg" height="44" alt="Live demo"/></a>&nbsp;&nbsp;<a href="https://github.com/ManasSaxena14/FinSight-AI-Intelligent-Financial-Forecasting-Advisory-System"><img src="./art/btn_code.svg" height="44" alt="View source"/></a></p>
 </td>
@@ -116,6 +127,8 @@
 <img width="100%" src="https://raw.githubusercontent.com/ManasSaxena14/ManasSaxena14/output/profile/activity.svg" alt="Contribution activity, last 60 days"/>
 
 <a href="https://leetcode.com/u/Manas-14"><img width="100%" src="https://raw.githubusercontent.com/ManasSaxena14/ManasSaxena14/output/profile/leetcode.svg" alt="LeetCode stats"/></a>
+
+<p align="center"><a href="./ACTIVITY.md">Daily GitHub and LeetCode log</a></p>
 
 <br/><br/>
 

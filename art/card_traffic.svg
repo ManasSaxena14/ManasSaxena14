@@ -20,7 +20,7 @@
   <rect width="500" height="238" fill="#111113"/>
   <rect width="500" height="238" fill="url(#rg-traffic)"/>
   <g >
-    <text class="idx" x="28" y="40">11</text>
+    <text class="idx" x="28" y="40">13</text>
     <text class="cat" x="56" y="40">DEEP LEARNING</text>
     <rect x="412.4" y="24" width="59.6" height="24" rx="12" fill="none" stroke="#27272a"/>
     <circle cx="426.4" cy="36" r="3" fill="#c8f25a"/>
