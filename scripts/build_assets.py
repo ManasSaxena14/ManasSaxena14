@@ -146,7 +146,7 @@ ABOUT_ROWS = [
     ("I BUILD", "Real-time platforms · AI agents and RAG · forecasting models · data stories"),
     ("CORE STACK", "TypeScript · React · Next.js · NestJS · Python · FastAPI · PostgreSQL · Redis"),
     ("I CARE ABOUT", "Concurrency, correctness, test coverage and p95 latency"),
-    ("OFF KEYBOARD", "Vice President, Finance Club · workshops, investment simulations and the club's budget"),
+    ("OFF KEYBOARD", "Current Vice President, Finance Club · workshops, investment simulations and the club's budget"),
     ("OPEN TO", "AI/ML and full-stack internships · freelance builds · anything where tech meets finance"),
 ]
 
@@ -549,7 +549,7 @@ def achievements():
         ("1st", "HACKATHON WINNER", "Cyber Security Hackathon", "First place at Rishihood University"),
         ("Gold", "QUANT CHALLENGE", "WorldQuant BRAIN", "Gold level in the WorldQuant Challenge"),
         ("2025", "EMERGING TALENT", "Naukri Young Turks", "National recognition from Naukri.com"),
-        ("VP", "LEADERSHIP", "Finance Club", "FinSetu India–US collab · Zerodha-partnered quiz"),
+        ("VP", "VICE PRESIDENT · PRESENT", "Finance Club", "FinSetu India–US collab · Zerodha-partnered quiz"),
     ]
     W, th, gap = 1000, 120, 12
     H = 3 * th + 2 * gap

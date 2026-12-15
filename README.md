@@ -114,7 +114,7 @@
 
 <img src="./art/section_achievements.svg" width="100%" alt="06 Recognition"/>
 
-<img src="./art/achievements.svg" width="100%" alt="Top 20 all-India at Cars24 Car-a-thon 2026; winner of the Cyber Security Hackathon at Rishihood University; Gold level in the WorldQuant Challenge; Naukri Young Turks 2025 Emerging Talent; Vice President, Finance Club"/>
+<img src="./art/achievements.svg" width="100%" alt="Top 20 all-India at Cars24 Car-a-thon 2026; winner of the Cyber Security Hackathon at Rishihood University; Gold level in the WorldQuant Challenge; Naukri Young Turks 2025 Emerging Talent; current Vice President, Finance Club"/>
 
 <p align="center">See the PIT-24 entry: <a href="https://pit24-site.vercel.app">solution</a> and <a href="https://pit24-simulation.vercel.app">3D simulation</a> · <a href="https://manas-saxena.vercel.app/certificates/worldquant-gold.webp">WorldQuant certificate</a></p>
 
