@@ -1,0 +1,45 @@
+name: Daily activity log
+
+# Commits one row a day to ACTIVITY.md. GitHub often delays or skips scheduled runs,
+# so this tries every 2 hours; after the first success each day the rest do nothing.
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/daily_log.py, .github/workflows/daily-log.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-log
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Kolkata # dates the commit in IST
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Add yesterday's GitHub and LeetCode activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/daily_log.py "${{ github.repository_owner }}"
+      - name: Commit
+        run: |
+          git add ACTIVITY.md
+          git diff --cached --quiet && echo "Already logged" && exit 0
+          # GitHub counts a commit on the profile graph only if its email belongs to the account
+          git config user.name "Manas Saxena"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git commit -q -m "Log activity for $(date -d yesterday +%F)"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
